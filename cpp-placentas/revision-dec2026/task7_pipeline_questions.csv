@@ -1,0 +1,30 @@
+question,item,value,source
+Q1 Imputation sample,Rows entering MICE,"All 45,268 singleton pregnancies (examined and not examined)","49: df <- readRDS('analytic_sample_corrected.RDS'), df2 built from df with no row filter, df_mi <- df2 (line 30 onward)"
+Q2 Outcome in the imputation model,Variables,ih1_mi (copy of ih1) and ih_obs (1 = examined at 12 months) are both in the MICE model,49 lines 104-105 (vars_to_impute)
+Q2 Outcome in the imputation model,Unexamined infants,"ih1_mi is missing for the 4,568 unexamined infants, is imputed (logistic regression) and then discarded ('multiple imputation, then deletion', von Hippel 2007). ih_obs is fully observed and used as a predictor. The analysis keeps the original, unimputed ih1, so no outcome is imputed in any model.","49 header and lines 120-125, 180-182 (select(-ih1_mi, -ih_obs))"
+Q3 At least one missing covariate,"9 covariates (primary) in the 45,268","7.5% (3,393/45,268)","analytic_sample_corrected.RDS, observed data"
+Q3 At least one missing covariate,"9 covariates (primary) in the 40,700","6.8% (2,781/40,700)","analytic_sample_corrected.RDS, observed data"
+Q3 At least one missing covariate,"12 covariates (original) in the 45,268","15.4% (6,989/45,268)","analytic_sample_corrected.RDS, observed data"
+Q3 At least one missing covariate,"12 covariates (original) in the 40,700","14.6% (5,951/40,700)","analytic_sample_corrected.RDS, observed data"
+Q3 Missing by covariate,age,"45,268: 0.0% (0/45,268) | 40,700: 0.0% (0/40,700)",observed data
+Q3 Missing by covariate,race,"45,268: 0.0% (0/45,268) | 40,700: 0.0% (0/40,700)",observed data
+Q3 Missing by covariate,educ,"45,268: 1.4% (642/45,268) | 40,700: 1.0% (396/40,700)",observed data
+Q3 Missing by covariate,income,"45,268: 6.3% (2,865/45,268) | 40,700: 5.7% (2,332/40,700)",observed data
+Q3 Missing by covariate,marital,"45,268: 0.0% (1/45,268) | 40,700: 0.0% (0/40,700)",observed data
+Q3 Missing by covariate,smoking,"45,268: 0.8% (342/45,268) | 40,700: 0.6% (239/40,700)",observed data
+Q3 Missing by covariate,parity,"45,268: 1.0% (469/45,268) | 40,700: 0.8% (342/40,700)",observed data
+Q3 Missing by covariate,infant_sex,"45,268: 0.1% (31/45,268) | 40,700: 0.0% (0/40,700)",observed data
+Q3 Missing by covariate,site,"45,268: 0.0% (0/45,268) | 40,700: 0.0% (0/40,700)",observed data
+Q3 Missing by covariate,bmi,"45,268: 8.7% (3,936/45,268) | 40,700: 8.4% (3,422/40,700)",observed data
+Q3 Missing by covariate,dm,"45,268: 0.0% (7/45,268) | 40,700: 0.0% (5/40,700)",observed data
+Q3 Missing by covariate,chronic_htn,"45,268: 0.0% (7/45,268) | 40,700: 0.0% (6/40,700)",observed data
+Q4 Multiple gestations,Offspring with a placental record (path1 and path2 and ncppbasa),"47,090",07 inner joins
+Q4 Multiple gestations,Rule in 07,Excluded if the pregnancy ID appears more than once after the merge (co-twins both with a record) OR plurality C10 is not 1 (catches a twin whose co-twin has no record). C10 missing also fails C10 == 1.,07 lines 117-131
+Q4 Multiple gestations,Duplicate pregnancy ID,"1.9% (906/47,090)",07 twin_pregids
+Q4 Multiple gestations,"Not duplicated, but C10 is 2 to 4","0.1% (27/47,090)",C10
+Q4 Multiple gestations,"Not duplicated, C10 missing","0.0% (0/47,090)",C10
+Q4 Multiple gestations,Total excluded as multiple gestations,"2.0% (933/47,090)",Matches the 933 in the manuscript
+Q4 Multiple gestations,Duplicate pregnancy IDs whose C10 is 1,0,should be 0 if C10 is consistent
+Q4 Multiple gestations,Remaining singletons,"46,157",
+Q4 Missing exposure,Missing MVM or AI among singletons,"1.9% (889/46,157)","missing MVM 887, missing AI only 2, leaving 45,268"
+Q4 Order in 07,Note,"07 removes duplicates, missing MVM and C10 != 1 in one filter, then missing AI. The manuscript reports multiples first (933 of 47,090) and missing exposure second (889 of 46,157).",07 lines 120-132

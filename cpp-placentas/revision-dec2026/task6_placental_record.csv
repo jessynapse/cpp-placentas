@@ -1,0 +1,70 @@
+Characteristic,Level,With placental record,Without placental record,SMD
+n,,"47,090","12,301",
+Study site,5,"10,788 (22.9)","2,949 (24.0)",0.73
+Study site,10,"2,318 (4.9)",667 (5.4),
+Study site,15,"2,575 (5.5)",59 (0.5),
+Study site,31,"1,911 (4.1)",351 (2.9),
+Study site,37,"3,399 (7.2)","1,039 (8.4)",
+Study site,45,"2,857 (6.1)",620 (5.0),
+Study site,50,"2,898 (6.2)",423 (3.4),
+Study site,55,"3,938 (8.4)",815 (6.6),
+Study site,60,"2,963 (6.3)",510 (4.1),
+Study site,66,"8,547 (18.2)","1,911 (15.5)",
+Study site,71,"3,803 (8.1)",381 (3.1),
+Study site,82,"1,093 (2.3)","2,576 (20.9)",
+Year of registration,1959,"1,732 (3.7)","3,911 (31.8)",0.81
+Year of registration,1960,"6,951 (14.8)","1,015 (8.3)",
+Year of registration,1961,"7,628 (16.2)","1,162 (9.4)",
+Year of registration,1962,"7,902 (16.8)","1,539 (12.5)",
+Year of registration,1963,"7,766 (16.5)","1,414 (11.5)",
+Year of registration,1964,"8,322 (17.7)","1,711 (13.9)",
+Year of registration,1965,"6,789 (14.4)","1,549 (12.6)",
+"Maternal age, years",Median (IQR),"23 (20, 28)","23 (20, 28)",0.02
+"Maternal age, years",Missing,0 (0.0),2 (<0.1),
+Race and ethnicity,White,"22,469 (47.7)","5,284 (43.0)",0.14
+Race and ethnicity,Black,"20,941 (44.5)","6,300 (51.2)",
+Race and ethnicity,Puerto Rican,"3,207 (6.8)",617 (5.0),
+Race and ethnicity,Other,473 (1.0),100 (0.8),
+Education,<HS,"8,102 (17.5)","2,029 (20.0)",0.08
+Education,Some HS,"18,376 (39.7)","4,076 (40.3)",
+Education,HS grad,"14,116 (30.5)","2,943 (29.1)",
+Education,College+,"5,746 (12.4)","1,072 (10.6)",
+Education,Missing,750 (1.6),"2,181 (17.7)",
+Annual family income,"<=$1,999",137 (0.3),32 (0.3),0.21
+Annual family income,"$2,000-$3,999","6,119 (13.9)","1,518 (16.6)",
+Annual family income,"$4,000-$5,999","19,002 (43.2)","4,468 (48.8)",
+Annual family income,"$6,000-$7,999","10,790 (24.5)","2,092 (22.8)",
+Annual family income,"$8,000-$9,999","4,913 (11.2)",710 (7.7),
+Annual family income,"$10,000-$14,999","1,792 (4.1)",207 (2.3),
+Annual family income,">=$15,000","1,236 (2.8)",135 (1.5),
+Annual family income,Missing,"3,101 (6.6)","3,139 (25.5)",
+Marital status,Married/CL,"36,527 (77.6)","9,331 (75.9)",0.08
+Marital status,Single,"6,608 (14.0)","2,051 (16.7)",
+Marital status,Wid/Div/Sep,"3,954 (8.4)",915 (7.4),
+Marital status,Missing,1 (<0.1),4 (<0.1),
+Smoking,Non-smoker,"24,334 (52.1)","6,324 (58.4)",0.14
+Smoking,1-19/day,"14,295 (30.6)","3,036 (28.0)",
+Smoking,20+/day,"8,104 (17.3)","1,466 (13.5)",
+Smoking,Missing,357 (0.8),"1,475 (12.0)",
+Parity,0,"13,839 (29.7)","3,537 (32.8)",0.07
+Parity,1,"10,562 (22.7)","2,424 (22.5)",
+Parity,2,"7,572 (16.3)","1,661 (15.4)",
+Parity,3,"5,268 (11.3)","1,141 (10.6)",
+Parity,4+,"9,352 (20.1)","2,020 (18.7)",
+Parity,Missing,497 (1.1),"1,518 (12.3)",
+"Pre-pregnancy BMI, kg/m2",Median (IQR),"21.8 (19.9, 24.6)","21.6 (19.8, 24.4)",0.05
+"Pre-pregnancy BMI, kg/m2",Missing,"4,054 (8.6)","2,640 (21.5)",
+Pre-pregnancy diabetes,No,"46,350 (98.4)","11,393 (98.0)",0.03
+Pre-pregnancy diabetes,Yes,733 (1.6),231 (2.0),
+Pre-pregnancy diabetes,Missing,7 (<0.1),677 (5.5),
+Chronic hypertension,No,"44,334 (94.2)","11,066 (95.1)",0.04
+Chronic hypertension,Yes,"2,748 (5.8)",567 (4.9),
+Chronic hypertension,Missing,8 (<0.1),668 (5.4),
+Infant sex,Female,"23,162 (49.2)","4,316 (48.6)",0.01
+Infant sex,Male,"23,889 (50.8)","4,556 (51.4)",
+Infant sex,Missing,39 (0.1),"3,429 (27.9)",
+Multiple birth,No,"46,157 (98.0)","9,583 (96.8)",0.08
+Multiple birth,Yes,933 (2.0),321 (3.2),
+Multiple birth,Missing,0 (0.0),"2,397 (19.5)",
+Foetal death,No,"46,258 (98.2)","10,949 (89.0)",0.38
+Foetal death,Yes,832 (1.8),"1,352 (11.0)",
