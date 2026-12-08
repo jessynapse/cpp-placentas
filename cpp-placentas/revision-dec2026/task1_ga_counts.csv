@@ -1,0 +1,53 @@
+group_type,group,cutoff,n_group,value,count,median_birthweight_g,ih_cases
+All,"All 45,268",Under 20 weeks,45268,"0.3% (116/45,268)",116,936,0
+All,"All 45,268",Over 44 weeks (45 or more),45268,"3.2% (1,466/45,268)",1466,3317,20
+All,"All 45,268",Over 45 weeks (46 or more),45268,"1.9% (868/45,268)",868,3317,13
+All,"All 45,268",Missing,45268,"0.5% (224/45,268)",224,3232,1
+Vital status,Examined at 12 months,Under 20 weeks,40700,"0.1% (42/40,700)",42,2863,0
+Vital status,Examined at 12 months,Over 44 weeks (45 or more),40700,"3.2% (1,319/40,700)",1319,3317,20
+Vital status,Examined at 12 months,Over 45 weeks (46 or more),40700,"1.9% (779/40,700)",779,3317,13
+Vital status,Examined at 12 months,Missing,40700,"0.5% (199/40,700)",199,3232,1
+Vital status,"Alive, no 12-month examination",Under 20 weeks,2734,"0.2% (5/2,734)",5,3118,NA
+Vital status,"Alive, no 12-month examination",Over 44 weeks (45 or more),2734,"4.1% (112/2,734)",112,3345,NA
+Vital status,"Alive, no 12-month examination",Over 45 weeks (46 or more),2734,"2.5% (69/2,734)",69,3374,NA
+Vital status,"Alive, no 12-month examination",Missing,2734,"0.7% (18/2,734)",18,3289,NA
+Vital status,Foetal death,Under 20 weeks,729,6.4% (47/729),47,126,NA
+Vital status,Foetal death,Over 44 weeks (45 or more),729,1.6% (12/729),12,2844,NA
+Vital status,Foetal death,Over 45 weeks (46 or more),729,1.2% (9/729),9,2825,NA
+Vital status,Foetal death,Missing,729,0.3% (2/729),2,993,NA
+Vital status,Death after live birth,Under 20 weeks,1105,"2.0% (22/1,105)",22,340,NA
+Vital status,Death after live birth,Over 44 weeks (45 or more),1105,"2.1% (23/1,105)",23,2977,NA
+Vital status,Death after live birth,Over 45 weeks (46 or more),1105,"1.0% (11/1,105)",11,2693,NA
+Vital status,Death after live birth,Missing,1105,"0.5% (5/1,105)",5,3440,NA
+"Placental injury pattern, all 45,268",Neither,Under 20 weeks,25515,"0.1% (34/25,515)",34,2778.5,0
+"Placental injury pattern, all 45,268",Neither,Over 44 weeks (45 or more),25515,"3.1% (793/25,515)",793,3317,11
+"Placental injury pattern, all 45,268",Neither,Over 45 weeks (46 or more),25515,"1.9% (476/25,515)",476,3345,7
+"Placental injury pattern, all 45,268",Neither,Missing,25515,"0.5% (118/25,515)",118,3289,0
+"Placental injury pattern, all 45,268",Maternal vascular malperfusion only,Under 20 weeks,9565,"0.3% (29/9,565)",29,510,0
+"Placental injury pattern, all 45,268",Maternal vascular malperfusion only,Over 44 weeks (45 or more),9565,"3.0% (283/9,565)",283,3260,5
+"Placental injury pattern, all 45,268",Maternal vascular malperfusion only,Over 45 weeks (46 or more),9565,"1.7% (162/9,565)",162,3260,3
+"Placental injury pattern, all 45,268",Maternal vascular malperfusion only,Missing,9565,"0.5% (52/9,565)",52,3217.5,1
+"Placental injury pattern, all 45,268",Acute inflammation only,Under 20 weeks,6634,"0.2% (14/6,634)",14,2608,0
+"Placental injury pattern, all 45,268",Acute inflammation only,Over 44 weeks (45 or more),6634,"4.0% (268/6,634)",268,3331,4
+"Placental injury pattern, all 45,268",Acute inflammation only,Over 45 weeks (46 or more),6634,"2.4% (159/6,634)",159,3317,3
+"Placental injury pattern, all 45,268",Acute inflammation only,Missing,6634,"0.5% (34/6,634)",34,3175,0
+"Placental injury pattern, all 45,268",Both,Under 20 weeks,3554,"1.1% (39/3,554)",39,227,0
+"Placental injury pattern, all 45,268",Both,Over 44 weeks (45 or more),3554,"3.4% (122/3,554)",122,3317,0
+"Placental injury pattern, all 45,268",Both,Over 45 weeks (46 or more),3554,"2.0% (71/3,554)",71,3232,0
+"Placental injury pattern, all 45,268",Both,Missing,3554,"0.6% (20/3,554)",20,3232,0
+"Placental injury pattern, examined 40,700",Neither,Under 20 weeks,23391,"0.1% (25/23,391)",25,2807,0
+"Placental injury pattern, examined 40,700",Neither,Over 44 weeks (45 or more),23391,"3.1% (718/23,391)",718,3317,11
+"Placental injury pattern, examined 40,700",Neither,Over 45 weeks (46 or more),23391,"1.9% (434/23,391)",434,3345,7
+"Placental injury pattern, examined 40,700",Neither,Missing,23391,"0.5% (108/23,391)",108,3289,0
+"Placental injury pattern, examined 40,700",Maternal vascular malperfusion only,Under 20 weeks,8429,"0.1% (5/8,429)",5,3260,0
+"Placental injury pattern, examined 40,700",Maternal vascular malperfusion only,Over 44 weeks (45 or more),8429,"2.9% (248/8,429)",248,3274.5,5
+"Placental injury pattern, examined 40,700",Maternal vascular malperfusion only,Over 45 weeks (46 or more),8429,"1.7% (141/8,429)",141,3289,3
+"Placental injury pattern, examined 40,700",Maternal vascular malperfusion only,Missing,8429,"0.5% (46/8,429)",46,3189,1
+"Placental injury pattern, examined 40,700",Acute inflammation only,Under 20 weeks,5985,"0.1% (8/5,985)",8,2821,0
+"Placental injury pattern, examined 40,700",Acute inflammation only,Over 44 weeks (45 or more),5985,"4.1% (246/5,985)",246,3345,4
+"Placental injury pattern, examined 40,700",Acute inflammation only,Over 45 weeks (46 or more),5985,"2.4% (144/5,985)",144,3317,3
+"Placental injury pattern, examined 40,700",Acute inflammation only,Missing,5985,"0.5% (28/5,985)",28,3132.5,0
+"Placental injury pattern, examined 40,700",Both,Under 20 weeks,2895,"0.1% (4/2,895)",4,2537.5,0
+"Placental injury pattern, examined 40,700",Both,Over 44 weeks (45 or more),2895,"3.7% (107/2,895)",107,3317,0
+"Placental injury pattern, examined 40,700",Both,Over 45 weeks (46 or more),2895,"2.1% (60/2,895)",60,3246,0
+"Placental injury pattern, examined 40,700",Both,Missing,2895,"0.6% (17/2,895)",17,3175,0

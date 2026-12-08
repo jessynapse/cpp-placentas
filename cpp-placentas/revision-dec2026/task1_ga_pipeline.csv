@@ -1,0 +1,7 @@
+step,script,uses_gestational_age,detail
+Cohort build,07-load-clean-corrected.R,Yes,"C1101 renamed gest_age (no cleaning). Derives preterm (<37 wk), preterm3 (<32, 32-36, >=37) and the SGA z-score (birthweight standardised within gestational week x infant sex, SGA if z < -1.28)."
+Imputation,49-imputation-m50-with-outcome.R,No,"gest_age, birthweight and plurality removed from the MICE model. Preterm, SGA and the z-score are carried along unchanged, not predictors."
+Censoring weights,"50-ipw-m50-with-outcome.R; 71, 72 (9 covariates)",No,Denominator: both placental patterns plus covariates only.
+Outcome models,"51-54, 70-73",No,"No reference to gest_age, preterm, SGA or birthweight."
+Table 1 and eTable 1,"67, 68, 75",Yes (descriptive only),"Gestational age, preterm birth and SGA rows. 75 sets implausible gestational age to missing (manuscript v6.6)."
+Sensitivity analysis,74,Yes,"Excludes 1,507 examined infants with improbable gestational age."

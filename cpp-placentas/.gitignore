@@ -13,3 +13,4 @@ data/
 # Aggregate results tables are safe to commit (no individual-level data)
 !cpp-placentas/outputs/*.csv
 !outputs/*.csv
+!revision-dec2026/*.csv
