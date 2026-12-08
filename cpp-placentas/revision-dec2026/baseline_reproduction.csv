@@ -1,0 +1,4 @@
+exposure,reproduced,manuscript_v6.6,match,n_cases,n_obs,n_imps
+Maternal vascular malperfusion only,"1.09 (0.90, 1.32)","1.09 (0.90, 1.32)",TRUE,700,40700,50
+Acute inflammation only,"1.05 (0.85, 1.30)","1.05 (0.85, 1.30)",TRUE,700,40700,50
+Both,"1.36 (1.04, 1.77)","1.36 (1.04, 1.77)",TRUE,700,40700,50
