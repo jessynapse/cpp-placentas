@@ -1,7 +1,7 @@
 # ==============================================================================
 # 84-etable-placental-record.R
 # CPP Placental Pathology -> Infantile Haemangioma
-# December 2026 revision: new eTable (Enrique's shell), offspring with and
+# December 2026 revision, Task 7: new eTable (Enrique's shell), offspring with and
 # without a placental pathology record, all 59,391 offspring.
 #
 # Placental record: child in both path1all and path2all (the inner joins 07
@@ -21,7 +21,7 @@
 # Yang and Dalton (2012) for categorical variables, missing values excluded.
 #
 # Input:  data/ncppbasa.sas7bdat, data/path1all.sas7bdat, data/path2all.sas7bdat
-# Output: revision-dec2026/etable_placental_record.csv
+# Output: revision-dec2026/task7_placental_record.csv
 # ==============================================================================
 
 suppressPackageStartupMessages({ library(tidyverse); library(haven) })
@@ -140,7 +140,7 @@ rr_fit <- function(f) { m <- glm(f, data = ie, family = poisson(link = "log"))
 add("Definite IH, no record vs record, RR (95% CI), crude", rr_fit(ih ~ norec), "", "")
 add("Definite IH, no record vs record, RR (95% CI), adjusted for study site", rr_fit(ih ~ norec + site), "", "")
 tab <- bind_rows(rows)
-write_csv(tab, file.path(rev_dir, "etable_placental_record.csv"))
+write_csv(tab, file.path(rev_dir, "task7_placental_record.csv"))
 print(tab, n = Inf, width = Inf)
 cat("\nC1092 missing:", sum(is.na(cnum(d$C1092))), " | exclusion missing:", sum(is.na(d$exclusion)), "\n")
 cat("Done\n")

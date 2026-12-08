@@ -1,7 +1,7 @@
 # ==============================================================================
 # 76-task1-gestational-age-check.R
 # CPP Placental Pathology -> Infantile Haemangioma
-# December 2026 revision, Task 1 (descriptive only, nothing is rerun)
+# December 2026 revision, Task 2 (descriptive only, nothing is rerun)
 #
 # Gestational age is the raw CPP variable C1101 (renamed gest_age in 07, with
 # no cleaning). This script:
@@ -14,9 +14,9 @@
 # after live birth (all other deaths).
 #
 # Input:  data/analytic_sample_corrected.RDS (from 07), data/ncppbasa.sas7bdat
-# Output: revision-dec2026/task1_ga_distribution.csv
-#         revision-dec2026/task1_ga_counts.csv
-#         revision-dec2026/task1_ga_pipeline.csv
+# Output: revision-dec2026/task2_ga_distribution.csv
+#         revision-dec2026/task2_ga_counts.csv
+#         revision-dec2026/task2_ga_pipeline.csv
 # ==============================================================================
 
 library(tidyverse)
@@ -68,7 +68,7 @@ dist <- tibble(gestational_age_weeks = ifelse(is.na(lev), "Missing", as.characte
 q <- function(x) quantile(x, c(0, .001, .005, .01, .05, .25, .5, .75, .95, .99, .995, .999, 1), na.rm = TRUE, type = 7)
 pcts <- tibble(statistic = names(q(a$ga)), `All 45,268` = q(a$ga), `Examined 40,700` = q(a$ga[ex]))
 print(dist, n = Inf); print(pcts)
-write_csv(dist, file.path(out_dir, "task1_ga_distribution.csv"))
+write_csv(dist, file.path(out_dir, "task2_ga_distribution.csv"))
 
 # ------------------------------------------------------------------------------
 # 3. COUNTS UNDER 20, OVER 44, OVER 45 WEEKS, BY VITAL STATUS AND PATTERN
@@ -90,7 +90,7 @@ counts <- bind_rows(
   map_dfr(levels(a$vital), ~ row_for(a[a$vital == .x, ], "Vital status", .x)),
   map_dfr(levels(a$pattern), ~ row_for(a[a$pattern == .x, ], "Placental injury pattern, all 45,268", .x)),
   map_dfr(levels(a$pattern), ~ row_for(a[ex & a$pattern == .x, ], "Placental injury pattern, examined 40,700", .x)))
-write_csv(counts, file.path(out_dir, "task1_ga_counts.csv"))
+write_csv(counts, file.path(out_dir, "task2_ga_counts.csv"))
 print(counts %>% select(group_type, group, cutoff, value, median_birthweight_g, ih_cases), n = Inf, width = Inf)
 
 # ------------------------------------------------------------------------------
@@ -104,5 +104,5 @@ pipe <- tribble(
   "Outcome models", "51-54, 70-73", "No", "No reference to gest_age, preterm, SGA or birthweight.",
   "Table 1 and eTable 1", "67, 68, 75", "Yes (descriptive only)", "Gestational age, preterm birth and SGA rows. 75 sets implausible gestational age to missing (manuscript v6.6).",
   "Sensitivity analysis", "74", "Yes", "Excludes 1,507 examined infants with improbable gestational age.")
-write_csv(pipe, file.path(out_dir, "task1_ga_pipeline.csv"))
+write_csv(pipe, file.path(out_dir, "task2_ga_pipeline.csv"))
 cat("\nDone\n")

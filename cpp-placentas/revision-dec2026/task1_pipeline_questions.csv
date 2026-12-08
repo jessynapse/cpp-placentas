@@ -1,0 +1,23 @@
+question,item,value,source
+Q1 Imputation sample,Rows entering MICE,"All 45,268 singleton pregnancies (40,700 examined and 4,568 not examined)","49: df <- readRDS('analytic_sample_corrected.RDS') (line 30); df2 and df_mi are built from df with no row filter (lines 35, 107)"
+Q2 Outcome in the imputation model,Is definite IH in the model?,"Yes. ih1_mi (a copy of definite IH, ih1) and ih_obs (1 = examined at 12 months) are both in vars_to_impute",49 lines 64-65 (definitions) and 99-105 (vars_to_impute)
+Q2 Outcome in the imputation model,Imputed for unexamined infants?,"Yes. ih1_mi is missing for the 4,568 unexamined infants (1,834 who died, 2,734 alive without an examination) and is imputed by logistic regression. ih_obs is fully observed and is a predictor only.",49 'MICE imputation methods' (ih1_mi = logreg); fully_obs includes ih_obs but not ih1_mi
+Q2 Outcome in the imputation model,Are imputed outcomes used downstream?,"No. 49 drops ih1_mi and ih_obs from the long data after imputation (select(-ih1_mi, -ih_obs)) and adds back the original, unimputed ih1. 50 recreates ih_obs from ih1 and exclusion, and every outcome model is fitted only in the 40,700 examined infants. The imputed outcomes only inform the covariate imputations (multiple imputation, then deletion).","49 lines 185 and 192; 50 line 45; 51 and 71 to 73 filter !is.na(ih1), exclusion == 0"
+Q3 At least one missing covariate,"9 covariates (current primary model) in the 45,268","7.5% (3,393/45,268)",observed data (07)
+Q3 At least one missing covariate,"9 covariates (current primary model) in the 40,700","6.8% (2,781/40,700)",observed data (07)
+Q3 At least one missing covariate,"12 covariates (original model) in the 45,268","15.4% (6,989/45,268)",observed data (07)
+Q3 At least one missing covariate,"12 covariates (original model) in the 40,700","14.6% (5,951/40,700)",observed data (07)
+Q4 Imputation model,All 19 variables in the model,"mvm, mvm3, mvm2, ai, ai3, age, bmi, smoking, parity, income, educ, marital, infant_sex, race, dm, chronic_htn, site, ih1_mi, ih_obs",49 lines 99-105
+Q4 Imputation model,Imputed (method),"bmi (predictive mean matching); smoking, parity, income, educ, marital (multinomial logistic); infant_sex, dm, chronic_htn, ih1_mi (logistic)","49 log, 'MICE imputation methods'"
+Q4 Imputation model,"Treated as fully observed (not imputed, predictors only)","mvm, mvm3, mvm2, ai, ai3, age, race, site, ih_obs",49 lines 121-124
+Q4 Imputation model,Missing values among the 'fully observed' variables,mvm 0; mvm3 0; mvm2 0; ai 0; ai3 0; age 0; race 0; site 0; ih_obs 0,"observed data; 49 also stops if any is missing (stopifnot, line 124), and the check passed in this session"
+Q4 Imputation model,"Missing values among the imputed variables (45,268)","bmi 3,936; smoking 342; parity 469; income 2,865; educ 642; marital 1; infant_sex 31; dm 7; chronic_htn 7; ih1_mi 4,568",observed data
+Q4 Imputation model,Not in the model,"Gestational age, birthweight, plurality, preterm birth and SGA (removed in 49), and the IDs. Every variable predicts every other except the fully observed rows (default predictor matrix). mvm, mvm3 and mvm2 (and ai, ai3) are versions of the same exposure, so mice drops the collinear copies within each imputation model by default.",49 lines 104 and 120
+Q4 Imputation model,Settings,"m = 50 (10 chains x 5), maxit = 10, seeds 12345 to 12354 (12344 + chain), mice defaults otherwise",49 lines 137-154
+Q5 Multiple gestations,Starting point,"47,090 offspring with a placental record (path1, path2 and ncppbasa inner joins)",07 lines 88-92
+Q5 Multiple gestations,Rule in 07,"Excluded if the pregnancy ID appears more than once after the merge (both co-twins have a record), or if plurality C10 is not 1 (a twin whose co-twin has no record). A missing C10 also fails C10 == 1.",07 lines 114-125
+Q5 Multiple gestations,Duplicate pregnancy ID,"1.9% (906/47,090)",07 twin_pregids
+Q5 Multiple gestations,"Not duplicated, plurality C10 2 to 4","0.1% (27/47,090)",C10
+Q5 Multiple gestations,"Not duplicated, C10 missing","0.0% (0/47,090)",C10
+Q5 Multiple gestations,Total excluded as multiple gestations,"2.0% (933/47,090)",Matches the 933 in the manuscript
+Q5 Multiple gestations,Then missing either placental pattern,"1.9% (889/46,157)","missing MVM 887, missing AI only 2, leaving 45,268 (manuscript: 889 of 46,157, leaving 45,268)"
