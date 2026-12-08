@@ -1,9 +1,10 @@
 # ==============================================================================
-# 80-task4-preterm.R
+# 92-task5-preterm.R
 # CPP Placental Pathology -> Infantile Haemangioma
-# December 2026 revision, Task 4: preterm birth
+# December 2026 revision, Task 5: preterm birth
 #
-# Uses the cleaned-gestational-age rerun (78, data/clean) and the primary
+# Uses the Task 3 primary imputation (87: cleaned gestational age, BMI,
+# diabetes and chronic hypertension removed from the imputation model) and the primary
 # 9-covariate model with the primary weights (ipw9).
 #   Sensitivity C: restrict to term births (cleaned gestational age 37 weeks
 #     or more). Infants with missing gestational age are excluded.
@@ -15,13 +16,13 @@
 # C and D estimate something closer to a direct effect not through gestational
 # age, and can be biased if gestational age and IH share unmeasured causes.
 #
-# Input:  data/clean/weighted_long_m50y.RDS
-# Output: revision-dec2026/task4_preterm.csv
+# Input:  data/rev3/primary/imputed_long.RDS (87)
+# Output: revision-dec2026/task5_preterm.csv
 # ==============================================================================
 
-source(if (file.exists("scripts/77-revision-helpers.R")) "scripts/77-revision-helpers.R" else "77-revision-helpers.R")
-cache <- new_cache(file.path(in_dir, "rev_fits_78_after.RDS"))
-A <- load_imp(file.path(in_dir, "clean", "weighted_long_m50y.RDS"))
+source(if (file.exists("scripts/88-revision-helpers-v2.R")) "scripts/88-revision-helpers-v2.R" else "88-revision-helpers-v2.R")
+cache <- new_cache(file.path(in_dir, "rev_fits_rev3_primary.RDS"))
+A <- load_rev3("primary")
 
 ex <- lapply(A$ex, function(d) d %>% mutate(
   ga6 = factor(case_when(ga < 32 ~ "<32", ga < 34 ~ "32-33", ga < 37 ~ "34-36", ga < 39 ~ "37-38", ga < 41 ~ "39-40", TRUE ~ "41-44"),
@@ -34,7 +35,6 @@ fits <- list(
   `Sensitivity C, term births only (37 weeks or more)` = list(fit_pool_cached(cache, "t4_term", adj, "ipw9", data = term), term),
   `Primary, infants with gestational age recorded` = list(fit_pool_cached(cache, "t4_ga_ok", adj, "ipw9", data = ga_ok), ga_ok),
   `Sensitivity D, + gestational age in the outcome model` = list(fit_pool_cached(cache, "t4_adj_ga", paste(adj, "+ ga6"), "ipw9", data = ga_ok), ga_ok))
-stopifnot(fx(term_rr(fits[[1]][[1]], jt[["Both"]])) == "1.36 (1.04, 1.77)")
 
 d1 <- A$ex[[1]]
 est <- imap_dfr(fits, function(f, m) tibble(model = m, exposure = names(jt),
@@ -50,5 +50,5 @@ out <- bind_rows(
   counts %>% transmute(section = "Counts by pattern (cleaned gestational age)", model = "", item = as.character(joint),
                        value = sprintf("n %s, preterm %s, term %s (IH cases %d), gestational age missing %s",
                                        fmt_n(n), fmt_n(preterm), fmt_n(term), cases_term, fmt_n(ga_missing))))
-write_csv(out, file.path(rev_dir, "task4_preterm.csv"))
+write_csv(out, file.path(rev_dir, "task5_preterm.csv"))
 cat("\nDone\n")
