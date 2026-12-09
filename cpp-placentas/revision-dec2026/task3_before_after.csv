@@ -1,0 +1,46 @@
+table,row,Before,After,change,identical
+"Table 2, unadjusted",Maternal vascular malperfusion only,"1.18 (0.98, 1.42)","1.18 (0.98, 1.42)",+0.0%,TRUE
+"Table 2, adjusted",Maternal vascular malperfusion only,"1.09 (0.90, 1.32)","1.09 (0.90, 1.32)",+0.0%,TRUE
+"Table 2, unadjusted",Acute inflammation only,"1.19 (0.96, 1.47)","1.19 (0.96, 1.47)",+0.0%,TRUE
+"Table 2, adjusted",Acute inflammation only,"1.05 (0.85, 1.30)","1.05 (0.85, 1.30)",+0.0%,TRUE
+"Table 2, unadjusted",Both,"1.55 (1.20, 1.99)","1.55 (1.20, 1.99)",+0.0%,TRUE
+"Table 2, adjusted",Both,"1.36 (1.04, 1.77)","1.36 (1.04, 1.77)",+0.0%,TRUE
+"Table 2, unadjusted",RERI,"0.18 (-0.28, 0.65)","0.18 (-0.28, 0.65)",+0.00,TRUE
+"Table 2, adjusted",RERI,"0.22 (-0.20, 0.63)","0.22 (-0.20, 0.63)",-0.00,TRUE
+"Table 2, unadjusted",AP,"0.12 (-0.16, 0.40)","0.12 (-0.16, 0.40)",+0.00,TRUE
+"Table 2, adjusted",AP,"0.16 (-0.12, 0.44)","0.16 (-0.12, 0.44)",-0.00,TRUE
+"Table 2, unadjusted",Ratio of RRs,"1.11 (0.78, 1.57)","1.11 (0.78, 1.57)",+0.0%,TRUE
+"Table 2, adjusted",Ratio of RRs,"1.18 (0.83, 1.68)","1.18 (0.83, 1.68)",-0.0%,TRUE
+"eTable 2, unadjusted",Any MVM vs none,"1.22 (1.05, 1.43)","1.22 (1.05, 1.43)",+0.0%,TRUE
+"eTable 2, adjusted",Any MVM vs none,"1.15 (0.97, 1.36)","1.15 (0.97, 1.36)",+0.0%,TRUE
+"eTable 2, unadjusted",Any AI vs none,"1.25 (1.06, 1.47)","1.25 (1.06, 1.47)",+0.0%,TRUE
+"eTable 2, adjusted",Any AI vs none,"1.12 (0.95, 1.33)","1.12 (0.95, 1.33)",+0.0%,TRUE
+"eTable 3, unadjusted",MVM grade Low,"1.24 (1.05, 1.46)","1.24 (1.05, 1.46)",+0.0%,TRUE
+"eTable 3, adjusted",MVM grade Low,"1.15 (0.96, 1.37)","1.15 (0.96, 1.37)",+0.0%,TRUE
+"eTable 3, unadjusted",AI stage Low,"1.48 (1.20, 1.82)","1.48 (1.20, 1.82)",+0.0%,TRUE
+"eTable 3, adjusted",AI stage Low,"1.25 (1.01, 1.53)","1.25 (1.01, 1.53)",+0.0%,TRUE
+"eTable 3, unadjusted",MVM grade High,"1.16 (0.81, 1.64)","1.16 (0.81, 1.64)",+0.0%,TRUE
+"eTable 3, adjusted",MVM grade High,"1.11 (0.78, 1.58)","1.11 (0.78, 1.58)",+0.0%,TRUE
+"eTable 3, unadjusted",AI stage High,"1.02 (0.80, 1.30)","1.02 (0.80, 1.30)",+0.0%,TRUE
+"eTable 3, adjusted",AI stage High,"0.98 (0.77, 1.26)","0.98 (0.77, 1.26)",+0.0%,TRUE
+"eTable 4, Boston",Maternal vascular malperfusion only,"0.93 (0.68, 1.26)","0.93 (0.68, 1.26)",-0.0%,TRUE
+"eTable 4, other 11 sites",Maternal vascular malperfusion only,"1.17 (0.90, 1.52)","1.17 (0.90, 1.52)",-0.0%,TRUE
+"eTable 4, Boston",Acute inflammation only,"1.02 (0.75, 1.39)","1.02 (0.75, 1.39)",-0.1%,TRUE
+"eTable 4, other 11 sites",Acute inflammation only,"1.07 (0.80, 1.44)","1.07 (0.80, 1.44)",+0.1%,TRUE
+"eTable 4, Boston",Both,"1.64 (1.16, 2.33)","1.64 (1.16, 2.33)",-0.0%,TRUE
+"eTable 4, other 11 sites",Both,"1.11 (0.75, 1.65)","1.11 (0.75, 1.65)",+0.1%,TRUE
+"eTable 5, definite or suspect IH",Maternal vascular malperfusion only,"1.10 (0.93, 1.30)","1.10 (0.93, 1.30)",+0.0%,TRUE
+"eTable 5, definite or suspect IH",Acute inflammation only,"1.04 (0.87, 1.25)","1.04 (0.87, 1.25)",+0.0%,TRUE
+"eTable 5, definite or suspect IH",Both,"1.28 (1.02, 1.61)","1.28 (1.02, 1.62)",+0.0%,FALSE
+"eTable 6, E-value",Maternal vascular malperfusion only,1.40 (CI bound 1.00),1.40 (CI bound 1.00),+0.0%,TRUE
+"eTable 6, E-value",Acute inflammation only,1.29 (CI bound 1.00),1.29 (CI bound 1.00),+0.0%,TRUE
+"eTable 6, E-value",Both,2.06 (CI bound 1.25),2.06 (CI bound 1.25),+0.0%,TRUE
+"eTable 6, maternal angioma bound",Both,3.09 (lower CI 1.12),3.09 (lower CI 1.12),+0.1%,TRUE
+"Table 1, preterm birth %",Neither,"11.5% (n = 23,283)","11.4% (n = 22,455)",-0.07,FALSE
+"Table 1, SGA %",Neither,"6.9% (n = 23,383)","7.0% (n = 22,450)",+0.03,FALSE
+"Table 1, preterm birth %",MVM only,"14.5% (n = 8,383)","14.6% (n = 8,104)",+0.13,FALSE
+"Table 1, SGA %",MVM only,"10.2% (n = 8,426)","10.4% (n = 8,103)",+0.18,FALSE
+"Table 1, preterm birth %",AI only,"12.5% (n = 5,957)","12.6% (n = 5,681)",+0.08,FALSE
+"Table 1, SGA %",AI only,"7.5% (n = 5,980)","7.7% (n = 5,678)",+0.20,FALSE
+"Table 1, preterm birth %",Both MVM and AI,"17.8% (n = 2,878)","18.0% (n = 2,754)",+0.19,FALSE
+"Table 1, SGA %",Both MVM and AI,"11.3% (n = 2,894)","11.3% (n = 2,753)",+0.03,FALSE

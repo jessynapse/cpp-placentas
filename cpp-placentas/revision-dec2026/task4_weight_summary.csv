@@ -1,0 +1,73 @@
+weights,statistic,pooled,range_across_imputations,note
+Primary (patterns + 9 covariates),mean,1.000,1.000 to 1.000,
+Primary (patterns + 9 covariates),sd,0.065,0.065 to 0.065,
+Primary (patterns + 9 covariates),min,0.910,0.910 to 0.912,
+Primary (patterns + 9 covariates),max,1.875,1.643 to 1.875,
+Primary (patterns + 9 covariates),p1,0.924,0.923 to 0.924,
+Primary (patterns + 9 covariates),p5,0.931,0.931 to 0.932,
+Primary (patterns + 9 covariates),p50,0.983,0.983 to 0.984,
+Primary (patterns + 9 covariates),p95,1.125,1.124 to 1.126,
+Primary (patterns + 9 covariates),p99,1.241,1.239 to 1.243,
+Primary (patterns + 9 covariates),n_gt5,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+Primary (patterns + 9 covariates),n_gt10,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+Primary (patterns + 9 covariates),n_gt20,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Primary specification, gabw imputation (reference for A)",mean,1.000,1.000 to 1.000,
+"Primary specification, gabw imputation (reference for A)",sd,0.065,0.064 to 0.065,
+"Primary specification, gabw imputation (reference for A)",min,0.910,0.910 to 0.912,
+"Primary specification, gabw imputation (reference for A)",max,1.773,1.633 to 1.773,
+"Primary specification, gabw imputation (reference for A)",p1,0.924,0.923 to 0.924,
+"Primary specification, gabw imputation (reference for A)",p5,0.932,0.931 to 0.932,
+"Primary specification, gabw imputation (reference for A)",p50,0.983,0.983 to 0.984,
+"Primary specification, gabw imputation (reference for A)",p95,1.125,1.124 to 1.126,
+"Primary specification, gabw imputation (reference for A)",p99,1.240,1.238 to 1.243,
+"Primary specification, gabw imputation (reference for A)",n_gt5,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Primary specification, gabw imputation (reference for A)",n_gt10,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Primary specification, gabw imputation (reference for A)",n_gt20,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A, + gestational age and birthweight (splines)",mean,0.995,0.995 to 0.995,
+"Sensitivity A, + gestational age and birthweight (splines)",sd,0.167,0.164 to 0.170,
+"Sensitivity A, + gestational age and birthweight (splines)",min,0.905,0.905 to 0.907,
+"Sensitivity A, + gestational age and birthweight (splines)",max,10.554,8.272 to 10.554,
+"Sensitivity A, + gestational age and birthweight (splines)",p1,0.919,0.918 to 0.920,
+"Sensitivity A, + gestational age and birthweight (splines)",p5,0.925,0.924 to 0.925,
+"Sensitivity A, + gestational age and birthweight (splines)",p50,0.965,0.965 to 0.965,
+"Sensitivity A, + gestational age and birthweight (splines)",p95,1.113,1.112 to 1.114,
+"Sensitivity A, + gestational age and birthweight (splines)",p99,1.477,1.467 to 1.483,
+"Sensitivity A, + gestational age and birthweight (splines)",n_gt5,490.00000000,9.00000000 to 11.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A, + gestational age and birthweight (splines)",n_gt10,1.00000000,0.00000000 to 1.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A, + gestational age and birthweight (splines)",n_gt20,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A, + gestational age and birthweight (linear)",mean,0.995,0.995 to 0.995,
+"Sensitivity A, + gestational age and birthweight (linear)",sd,0.115,0.114 to 0.116,
+"Sensitivity A, + gestational age and birthweight (linear)",min,0.903,0.903 to 0.903,
+"Sensitivity A, + gestational age and birthweight (linear)",max,5.439,5.165 to 5.439,
+"Sensitivity A, + gestational age and birthweight (linear)",p1,0.913,0.912 to 0.913,
+"Sensitivity A, + gestational age and birthweight (linear)",p5,0.921,0.920 to 0.921,
+"Sensitivity A, + gestational age and birthweight (linear)",p50,0.966,0.966 to 0.966,
+"Sensitivity A, + gestational age and birthweight (linear)",p95,1.154,1.153 to 1.155,
+"Sensitivity A, + gestational age and birthweight (linear)",p99,1.433,1.429 to 1.436,
+"Sensitivity A, + gestational age and birthweight (linear)",n_gt5,51.00000000,1.00000000 to 2.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A, + gestational age and birthweight (linear)",n_gt10,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A, + gestational age and birthweight (linear)",n_gt20,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",mean,0.988,0.988 to 0.988,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",sd,0.079,0.079 to 0.080,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",min,0.918,0.918 to 0.920,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",max,1.483,1.467 to 1.483,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",p1,0.919,0.918 to 0.920,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",p5,0.925,0.924 to 0.925,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",p50,0.965,0.965 to 0.965,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",p95,1.113,1.112 to 1.114,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",p99,1.467,1.467 to 1.483,
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",n_gt5,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",n_gt10,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity A2, splines truncated at 1st and 99th percentiles",n_gt20,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity B, live births (survival x examination)",mean,1.000,1.000 to 1.000,
+"Sensitivity B, live births (survival x examination)",sd,0.058,0.057 to 0.058,
+"Sensitivity B, live births (survival x examination)",min,0.922,0.922 to 0.923,
+"Sensitivity B, live births (survival x examination)",max,1.682,1.616 to 1.682,
+"Sensitivity B, live births (survival x examination)",p1,0.929,0.929 to 0.929,
+"Sensitivity B, live births (survival x examination)",p5,0.938,0.938 to 0.938,
+"Sensitivity B, live births (survival x examination)",p50,0.985,0.985 to 0.985,
+"Sensitivity B, live births (survival x examination)",p95,1.106,1.106 to 1.108,
+"Sensitivity B, live births (survival x examination)",p99,1.203,1.200 to 1.205,
+"Sensitivity B, live births (survival x examination)",n_gt5,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity B, live births (survival x examination)",n_gt10,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"
+"Sensitivity B, live births (survival x examination)",n_gt20,0.00000000,0.00000000 to 0.00000000,"pooled = total over 50 imputations of 40,700 infants; range = count per imputation"

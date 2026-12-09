@@ -20,7 +20,7 @@ in_dir  <- file.path(proj, "data")
 rev_dir <- file.path(proj, "revision-dec2026")
 dir.create(rev_dir, showWarnings = FALSE)
 n_cores <- min(4, detectCores())
-fmt_n <- function(x) format(x, big.mark = ",", trim = TRUE)
+fmt_n <- function(x) formatC(round(as.numeric(x)), big.mark = ",", format = "d")  # integer counts, no stray decimals
 pct   <- function(k, n) sprintf("%.1f%% (%s/%s)", 100 * k / n, fmt_n(k), fmt_n(n))
 f2    <- function(r, l, u) sprintf("%.2f (%.2f, %.2f)", r, l, u)
 fx    <- function(x) f2(x[[1]], x[[2]], x[[3]])

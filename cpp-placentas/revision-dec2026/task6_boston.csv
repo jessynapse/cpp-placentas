@@ -1,0 +1,77 @@
+section,row,item,value
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Maternal vascular malperfusion only,"Other 11 sites, aRR (95% CI)","1.17 (0.91, 1.52)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Maternal vascular malperfusion only,"Boston, aRR (95% CI)","0.95 (0.69, 1.29)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Maternal vascular malperfusion only,"Ratio of aRRs, Boston vs other 11 sites (95% CI)","0.81 (0.54, 1.21)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Maternal vascular malperfusion only,boston_cases,52
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Maternal vascular malperfusion only,boston_n,1941
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Acute inflammation only,"Other 11 sites, aRR (95% CI)","1.07 (0.80, 1.44)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Acute inflammation only,"Boston, aRR (95% CI)","1.03 (0.76, 1.40)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Acute inflammation only,"Ratio of aRRs, Boston vs other 11 sites (95% CI)","0.96 (0.63, 1.46)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Acute inflammation only,boston_cases,53
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Acute inflammation only,boston_n,1819
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Both,"Other 11 sites, aRR (95% CI)","1.12 (0.75, 1.66)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Both,"Boston, aRR (95% CI)","1.66 (1.17, 2.35)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Both,"Ratio of aRRs, Boston vs other 11 sites (95% CI)","1.48 (0.87, 2.51)"
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Both,boston_cases,37
+"Product term, pattern x Boston (9-covariate model, 700 cases / 40,700 infants)",Both,boston_n,790
+Leave one site out,5 Boston,n_obs,31040
+Leave one site out,5 Boston,n_cases,410
+Leave one site out,5 Boston,"Both vs neither, aRR (95% CI)","1.11 (0.75, 1.65)"
+Leave one site out,5 Boston,MVM only vs neither,"1.17 (0.90, 1.52)"
+Leave one site out,5 Boston,AI only vs neither,"1.07 (0.80, 1.44)"
+Leave one site out,10 Buffalo,n_obs,38518
+Leave one site out,10 Buffalo,n_cases,621
+Leave one site out,10 Buffalo,"Both vs neither, aRR (95% CI)","1.44 (1.09, 1.89)"
+Leave one site out,10 Buffalo,MVM only vs neither,"1.07 (0.87, 1.32)"
+Leave one site out,10 Buffalo,AI only vs neither,"1.03 (0.82, 1.29)"
+Leave one site out,15 New Orleans,n_obs,38368
+Leave one site out,15 New Orleans,n_cases,677
+Leave one site out,15 New Orleans,"Both vs neither, aRR (95% CI)","1.36 (1.04, 1.78)"
+Leave one site out,15 New Orleans,MVM only vs neither,"1.09 (0.90, 1.33)"
+Leave one site out,15 New Orleans,AI only vs neither,"1.05 (0.85, 1.30)"
+Leave one site out,31 New York (Columbia),n_obs,38938
+Leave one site out,31 New York (Columbia),n_cases,666
+Leave one site out,31 New York (Columbia),"Both vs neither, aRR (95% CI)","1.34 (1.02, 1.76)"
+Leave one site out,31 New York (Columbia),MVM only vs neither,"1.09 (0.89, 1.33)"
+Leave one site out,31 New York (Columbia),AI only vs neither,"1.04 (0.84, 1.30)"
+Leave one site out,37 Baltimore,n_obs,38033
+Leave one site out,37 Baltimore,n_cases,684
+Leave one site out,37 Baltimore,"Both vs neither, aRR (95% CI)","1.38 (1.06, 1.81)"
+Leave one site out,37 Baltimore,MVM only vs neither,"1.09 (0.90, 1.33)"
+Leave one site out,37 Baltimore,AI only vs neither,"1.05 (0.85, 1.30)"
+Leave one site out,45 Virginia,n_obs,38381
+Leave one site out,45 Virginia,n_cases,652
+Leave one site out,45 Virginia,"Both vs neither, aRR (95% CI)","1.39 (1.05, 1.84)"
+Leave one site out,45 Virginia,MVM only vs neither,"1.09 (0.89, 1.33)"
+Leave one site out,45 Virginia,AI only vs neither,"1.05 (0.85, 1.31)"
+Leave one site out,50 Minnesota,n_obs,38110
+Leave one site out,50 Minnesota,n_cases,623
+Leave one site out,50 Minnesota,"Both vs neither, aRR (95% CI)","1.31 (1.00, 1.73)"
+Leave one site out,50 Minnesota,MVM only vs neither,"1.05 (0.86, 1.29)"
+Leave one site out,50 Minnesota,AI only vs neither,"1.04 (0.83, 1.31)"
+Leave one site out,55 New York Medical College,n_obs,37438
+Leave one site out,55 New York Medical College,n_cases,669
+Leave one site out,55 New York Medical College,"Both vs neither, aRR (95% CI)","1.37 (1.05, 1.80)"
+Leave one site out,55 New York Medical College,MVM only vs neither,"1.09 (0.89, 1.33)"
+Leave one site out,55 New York Medical College,AI only vs neither,"1.03 (0.83, 1.28)"
+Leave one site out,60 Oregon,n_obs,38070
+Leave one site out,60 Oregon,n_cases,671
+Leave one site out,60 Oregon,"Both vs neither, aRR (95% CI)","1.34 (1.02, 1.75)"
+Leave one site out,60 Oregon,MVM only vs neither,"1.06 (0.87, 1.29)"
+Leave one site out,60 Oregon,AI only vs neither,"1.08 (0.87, 1.34)"
+Leave one site out,66 Pennsylvania,n_obs,33560
+Leave one site out,66 Pennsylvania,n_cases,669
+Leave one site out,66 Pennsylvania,"Both vs neither, aRR (95% CI)","1.33 (1.02, 1.74)"
+Leave one site out,66 Pennsylvania,MVM only vs neither,"1.08 (0.89, 1.32)"
+Leave one site out,66 Pennsylvania,AI only vs neither,"1.07 (0.87, 1.33)"
+Leave one site out,71 Providence,n_obs,37557
+Leave one site out,71 Providence,n_cases,662
+Leave one site out,71 Providence,"Both vs neither, aRR (95% CI)","1.48 (1.13, 1.94)"
+Leave one site out,71 Providence,MVM only vs neither,"1.10 (0.90, 1.35)"
+Leave one site out,71 Providence,AI only vs neither,"1.06 (0.85, 1.31)"
+Leave one site out,82 Tennessee,n_obs,39687
+Leave one site out,82 Tennessee,n_cases,696
+Leave one site out,82 Tennessee,"Both vs neither, aRR (95% CI)","1.35 (1.04, 1.77)"
+Leave one site out,82 Tennessee,MVM only vs neither,"1.10 (0.91, 1.34)"
+Leave one site out,82 Tennessee,AI only vs neither,"1.06 (0.86, 1.31)"
+Leave one site out,None (primary),"Both vs neither, aRR (95% CI)","1.36 (1.04, 1.77)"

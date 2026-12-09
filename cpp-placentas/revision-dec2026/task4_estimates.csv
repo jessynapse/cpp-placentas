@@ -1,0 +1,5 @@
+exposure,Primary,"Primary weights, gabw imputation",Sensitivity A (splines),Sensitivity A (linear),"Sensitivity A2 (splines, truncated)",Sensitivity B (live births),"change vs primary: Primary weights, gabw imputation",change vs primary: Sensitivity A (splines),change vs primary: Sensitivity A (linear),"change vs primary: Sensitivity A2 (splines, truncated)",change vs primary: Sensitivity B (live births),n_cases,n_obs
+Neither,1.00 (Reference),1.00 (Reference),1.00 (Reference),1.00 (Reference),1.00 (Reference),1.00 (Reference),NA,NA,NA,NA,NA,700,40700
+Maternal vascular malperfusion only,"1.09 (0.90, 1.32)","1.09 (0.90, 1.32)","1.11 (0.91, 1.35)","1.12 (0.92, 1.36)","1.11 (0.91, 1.35)","1.09 (0.89, 1.32)",-0.0%,+2.1%,+2.4%,+1.6%,-0.3%,700,40700
+Acute inflammation only,"1.05 (0.85, 1.30)","1.05 (0.85, 1.30)","1.08 (0.87, 1.35)","1.06 (0.86, 1.31)","1.06 (0.85, 1.31)","1.05 (0.85, 1.30)",-0.0%,+2.7%,+0.8%,+0.3%,-0.1%,700,40700
+Both,"1.36 (1.04, 1.77)","1.36 (1.04, 1.77)","1.63 (1.20, 2.23)","1.49 (1.13, 1.98)","1.41 (1.08, 1.84)","1.35 (1.04, 1.76)",+0.0%,+20.1%,+9.8%,+3.8%,-0.4%,700,40700

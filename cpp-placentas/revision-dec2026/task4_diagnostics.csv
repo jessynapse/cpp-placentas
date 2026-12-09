@@ -1,0 +1,25 @@
+denominator_model,population,gestational_age,n_per_imputation,mean_p,median_p,p1_p,min_p,largest_weight,flag_min_under_0.05
+Primary (patterns + 9 covariates),"All 45,268",Under 28,518,0.849,0.865,0.655,0.578,1.56,
+Primary (patterns + 9 covariates),"All 45,268",28-31,998,0.876,0.888,0.685,0.571,1.57,
+Primary (patterns + 9 covariates),"All 45,268",32-36,5063,0.890,0.900,0.700,0.586,1.53,
+Primary (patterns + 9 covariates),"All 45,268",37 or more,38688,0.902,0.914,0.724,0.507,1.77,
+Primary (patterns + 9 covariates),"Examined 40,700",Under 28,83,0.857,0.871,0.680,0.665,1.50,
+Primary (patterns + 9 covariates),"Examined 40,700",28-31,676,0.883,0.894,0.702,0.594,1.68,
+Primary (patterns + 9 covariates),"Examined 40,700",32-36,4372,0.893,0.903,0.703,0.586,1.71,
+Primary (patterns + 9 covariates),"Examined 40,700",37 or more,35569,0.904,0.916,0.729,0.507,1.97,
+Sensitivity A (splines),"All 45,268",Under 28,518,0.213,0.138,0.019,0.008,108.90,YES
+Sensitivity A (splines),"All 45,268",28-31,998,0.660,0.774,0.084,0.024,36.96,YES
+Sensitivity A (splines),"All 45,268",32-36,5063,0.855,0.896,0.316,0.044,20.29,YES
+Sensitivity A (splines),"All 45,268",37 or more,38688,0.920,0.933,0.748,0.068,13.17,
+Sensitivity A (splines),"Examined 40,700",Under 28,83,0.505,0.522,0.120,0.102,9.77,
+Sensitivity A (splines),"Examined 40,700",28-31,676,0.748,0.823,0.198,0.085,11.74,
+Sensitivity A (splines),"Examined 40,700",32-36,4372,0.869,0.903,0.444,0.123,8.14,
+Sensitivity A (splines),"Examined 40,700",37 or more,35569,0.923,0.934,0.766,0.306,3.27,
+Sensitivity A (linear),"All 45,268",Under 28,518,0.355,0.334,0.079,0.040,22.42,YES
+Sensitivity A (linear),"All 45,268",28-31,998,0.693,0.739,0.244,0.092,9.75,
+Sensitivity A (linear),"All 45,268",32-36,5063,0.833,0.860,0.454,0.151,5.96,
+Sensitivity A (linear),"All 45,268",37 or more,38688,0.920,0.934,0.729,0.230,3.91,
+Sensitivity A (linear),"Examined 40,700",Under 28,83,0.548,0.535,0.238,0.165,6.05,
+Sensitivity A (linear),"Examined 40,700",28-31,676,0.751,0.785,0.334,0.170,5.90,
+Sensitivity A (linear),"Examined 40,700",32-36,4372,0.844,0.868,0.502,0.234,4.28,
+Sensitivity A (linear),"Examined 40,700",37 or more,35569,0.923,0.936,0.743,0.464,2.15,
